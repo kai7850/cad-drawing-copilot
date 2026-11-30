@@ -1,0 +1,11 @@
+{
+  "part": "flange",
+  "params": {
+    "outer_d": 150,
+    "inner_d": 55,
+    "pcd": 118,
+    "bolt_n": 8,
+    "bolt_d": 12,
+    "thickness": 16
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "part": "socket_plate",
+  "params": {
+    "width": 200,
+    "height": 120,
+    "hole_d": 8,
+    "pitch_x": 170,
+    "pitch_y": 90,
+    "rows": 2,
+    "cols": 3,
+    "plate_t": 4
+  }
+}

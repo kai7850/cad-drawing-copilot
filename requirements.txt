@@ -1,0 +1,5 @@
+# 实测环境：Python 3.13 / ezdxf 1.4 / matplotlib 3.11 / requests 2.34
+ezdxf>=1.1
+matplotlib>=3.7
+requests>=2.28
+# 规则解析与 DXF 生成均不依赖大模型；OPENAI_API_KEY 为可选项
